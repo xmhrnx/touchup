@@ -99,8 +99,7 @@ func main() {
 	var root *shell.Shell
 	var builtMode giode.Mode
 	var builtLocale string
-	defer selfupdate.Config(app).Start().Stop()
-	if err := app.Run(func() giode.Element {
+	if err := selfupdate.Updates.Run(app, func() giode.Element {
 		if root == nil || giode.CurrentMode() != builtMode || i18n.Locale() != builtLocale {
 			root, builtMode, builtLocale = shell.New(s, dragging), giode.CurrentMode(), i18n.Locale()
 		}

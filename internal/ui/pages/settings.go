@@ -2,6 +2,7 @@ package pages
 
 import (
 	"fmt"
+	"github.com/mehran9675/touchup/internal/selfupdate"
 	"slices"
 	"strings"
 
@@ -227,6 +228,7 @@ func (p *Settings) content() giode.Element {
 			tool("ffplay", "FFplay", s.Tools.FFplay, tr.T("Comes with most FFmpeg builds; plays audio previews.")),
 			tool("python", "Python", s.Python, s.PythonNote),
 		),
+		selfupdate.Updates.Panel(),
 		section(tr.T("Storage"),
 			components.SettingRow(tr.T("Engines folder"), paths.Engines(), p.showData),
 			components.SettingRow(tr.T("Keep work files"), tr.T("Keep extracted frames and clips after each job, for debugging."), p.keepWork),
