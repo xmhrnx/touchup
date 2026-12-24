@@ -30,10 +30,10 @@ github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef h1:Ch6Q+AZUxDBCVqd
 github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef/go.mod h1:nXTWP6+gD5+LUJ8krVhhoeHjvHTutPxMYl5SvkcnJNE=
 github.com/xmhrnx/giode v1.0.25-alpha.1 h1:DxBCR84ej9/xBNaSW63q+OtcKnfB6VbnNwFqG4GdVow=
 github.com/xmhrnx/giode v1.0.25-alpha.1/go.mod h1:7HSO4zuPJmKi3t1KhKkk6XjEv40yfEhQCb9frVULMdA=
-github.com/xmhrnx/giode/autoupdate v0.0.0-20261223095212-03ffe4796b3d h1:z+OF1NkBrC/aOyzzUBNAEXHVXVvC2t+uWMMdrMsGnyc=
-github.com/xmhrnx/giode/autoupdate v0.0.0-20261223095212-03ffe4796b3d/go.mod h1:46yxfz8iuWjEBjSQmcAesZ0daehd9GUojoNSdgZrI+o=
-github.com/xmhrnx/giode/autoupdate/controls/legacy v0.0.0-20261223100111-da501afec5fa h1:OYjL93RjHOL1ucx+gyJzZOafPte8MN/do9y1RMJwTBM=
-github.com/xmhrnx/giode/autoupdate/controls/legacy v0.0.0-20261223100111-da501afec5fa/go.mod h1:vcPoH4E3UWQUSzIVeGUtGQKJEf4vu2cikAqqImqXKVQ=
+github.com/xmhrnx/giode/autoupdate v0.0.0-20261224221919-4a6220df63a5 h1:aJPll9gJLN05VwCdiv5cJ7WjMPSoV2dAtnsrXS5Sy5I=
+github.com/xmhrnx/giode/autoupdate v0.0.0-20261224221919-4a6220df63a5/go.mod h1:46yxfz8iuWjEBjSQmcAesZ0daehd9GUojoNSdgZrI+o=
+github.com/xmhrnx/giode/autoupdate/controls/legacy v0.0.0-20261224222026-39c5c9ea667e h1:4uC+snYybHth2xtCzdXq7DXCdwq/bqx9ksRfrR1+RnQ=
+github.com/xmhrnx/giode/autoupdate/controls/legacy v0.0.0-20261224222026-39c5c9ea667e/go.mod h1:TksFWQ76IHg6X/JE8b0V5y7qd4PZhsfD/2ep/i+iR+Q=
 github.com/yuin/goldmark v1.4.13 h1:fVcFKWvrslecOb/tg+Cc05dkeYx540o0FuFt3nUVDoE=
 github.com/yuin/goldmark v1.4.13/go.mod h1:6yULJ656Px+3vBD8DxQVa3kxgyrAnzto9xy5taEt/CY=
 golang.org/x/exp v0.0.0-20250408133849-7e4ce0ab07d0 h1:R84qjqJb5nVJMxqWYb3np9L5ZsaDtB+a39EqjV0JSUM=

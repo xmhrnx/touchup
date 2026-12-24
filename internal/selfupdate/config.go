@@ -9,9 +9,13 @@ import (
 	controls "github.com/xmhrnx/giode/autoupdate/controls/legacy"
 )
 
+// The release workflow records the exact tag, including any fourth
+// component. Local builds must never overwrite a developer's executable.
+//
 //go:embed release.txt
 var tag string
 
+// Updates checks for releases and asks before it downloads or installs one.
 var Updates = controls.New(autoupdate.Config{
 	Repo: "touchup", Name: "TouchUp", Version: strings.TrimSpace(tag),
 }, "TouchUp")
